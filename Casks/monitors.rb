@@ -1,6 +1,6 @@
 cask "monitors" do
-  version "1.1.0"
-  sha256 "47d99c640d059fd144875950b4d4b16fce39e181aa10a76b6ee29eb93c12a73d"
+  version "1.2.0"
+  sha256 "8cc7751a09b7f7e1ab29043cf6640bd2c8a8a4120efc80493e107adc3622c37a"
 
   url "https://github.com/passs0/monitors/releases/download/v#{version}/monitors-v#{version}.dmg"
   name "Monitors"

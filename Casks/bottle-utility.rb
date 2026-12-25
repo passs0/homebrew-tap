@@ -1,6 +1,6 @@
 cask "bottle-utility" do
-  version "2.11.0"
-  sha256 "6fb374ef8c732899b04aad4a6ddf1339d535e031185d3e9a63c1d4f38d72d25f"
+  version "2.12.0"
+  sha256 "c9b30e0521459c90eb56ab89d9dbc02e04f8e3198bedfde1c7fc3412b2952cd1"
 
   url "https://github.com/passs0/bottle-utility/releases/download/v#{version}/bottle-utility-v#{version}.dmg"
   name "Bottle Utility"

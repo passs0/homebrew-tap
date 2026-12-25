@@ -1,6 +1,6 @@
 cask "gamepad-battery" do
-  version "1.3.0"
-  sha256 "2219828e9d69e839f2aba220f6e53c4c4d737c96fa0120108040aa8dd02103be"
+  version "1.4.0"
+  sha256 "79fbff06658d220d0b3d24c67e0d3828205c862889dabcc91034fd3463ef7879"
 
   url "https://github.com/passs0/gamepad-battery/releases/download/v#{version}/gamepad-battery-v#{version}.dmg"
   name "Gamepad Battery"

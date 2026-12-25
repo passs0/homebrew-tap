@@ -1,6 +1,6 @@
 cask "archive" do
-  version "1.1.0"
-  sha256 "f0c4c4d6425f054b56b0b9cd869b67b2df150667cf01397e8b8fac93f3a83c6b"
+  version "1.2.0"
+  sha256 "903b850290d6756eb85bfb102765ac33b6cd576b6a5c59da9f35e2239a23bfc8"
 
   url "https://github.com/passs0/archive/releases/download/v#{version}/archive-v#{version}.dmg"
   name "Archive"
